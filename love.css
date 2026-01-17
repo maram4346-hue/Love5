@@ -1,0 +1,71 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma;
+  text-align: center;
+
+
+  background-image: url("https://i.postimg.cc/QNzY5hzY/IMG-3766.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  min-height: 100vh;
+}
+
+    .card {
+     
+ 
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(8px);
+
+  border-radius: 20px;
+
+
+      
+      width: 90%;
+      overflow:auto;
+      margin: auto;
+      padding: 15px;
+      border-radius: 20px; 
+      
+    }
+
+    h1 {
+      font-size:90px;
+      font-weight:750;
+      font-family:'Dancing Script'
+      
+    }
+    p{
+     font-size:60px;
+      font-weight:600;
+       font-family:'Aref Ruqaa'
+
+    }
+
+    button {
+      background: #4D0013;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      margin: 10px;
+      border-radius: 10px;
+      font-size: 60px;
+      cursor: pointer;
+      font-family:'Aref Ruqaa'
+    }
+
+    button:hover {
+      background: #d63c6b;
+    }
+
+    .hidden {
+      display: none;
+    }
+  
